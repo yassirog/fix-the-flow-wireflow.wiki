@@ -2,5 +2,5 @@ Ik heb een ontwerp gemaakt in Figma, ik ben begonnen met 1 scherm. Nadat ik die 
 
 Mijn scherm bestaat eigenlijk in maar 2 opties en dat zijn:
 
-*** Typen**
-*** Klikken**
+1. Typen
+1. Klikken
