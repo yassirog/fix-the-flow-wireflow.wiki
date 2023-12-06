@@ -15,4 +15,4 @@ Feedback van Rosa Hoffer van 2e jaar:
 
 Na enige feedback van docenten om mijn beeld te verduidelijken van mijn Wireflow heb ik een nieuwere versie gemaakt in de hoop hun beeld te verduidelijken.
 
-![image](https://github.com/yassirog/fix-the-flow-wireflow/assets/144006281/d5942268-38da-4573-9abe-a219b3178852)
+![image](https://github.com/yassirog/fix-the-flow-wireflow/assets/144006281/87b01eb8-af8d-410f-bd44-672d7f5aa819)
