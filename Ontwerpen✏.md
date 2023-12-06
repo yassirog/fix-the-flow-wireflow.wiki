@@ -9,5 +9,10 @@ Je krijgt een lijst met artikelen die Spatwater/b-RAIN aanbied en worden allemaa
 
 ![image](https://github.com/yassirog/fix-the-flow-wireflow/assets/144006281/0cbf0828-f25d-4f44-96d3-4a4bccfb80ec)
 
+Feedback van Rosa Hoffer van 2e jaar:
+* Zoekbutton meer vormgeven
+* Titel voor de User-Story/Wireflow
+
+Na enige feedback van docenten om mijn beeld te verduidelijken van mijn Wireflow heb ik een nieuwere versie gemaakt in de hoop hun beeld te verduidelijken.
 
 ![image](https://github.com/yassirog/fix-the-flow-wireflow/assets/144006281/d5942268-38da-4573-9abe-a219b3178852)
